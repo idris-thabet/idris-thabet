@@ -1,16 +1,15 @@
-## Hi there 👋
+# Idris Thabet
 
-<!--
-**idris-thabet/idris-thabet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Élève-ingénieur en informatique à ESPRIT (option Gaming) · À la recherche d'un stage PFE 2027
 
-Here are some ideas to get you started:
+- Full-stack : Next.js, FastAPI, Spring Boot, PostgreSQL
+- DevOps : Docker, Jenkins, Kubernetes
+- IA et jeux vidéo : Unity, C#, ML-Agents, Unreal Engine 5
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+- Moteur physique 3D écrit de zéro (C#, XPBD)
+- Robot nettoyeur autonome par apprentissage par renforcement (Unity ML-Agents, PyTorch)
+- Gem Mine : agents IA A*, D* Lite, Behavior Tree, MCTS
+- Pipeline CI/CD Spring Boot (Jenkins, Docker, Kubernetes)
+
+📫 idris.thabet.dev@gmail.com · [LinkedIn](https://linkedin.com/in/idris-thabet)
